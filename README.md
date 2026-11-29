@@ -15,6 +15,7 @@ Small machine learning practice notebooks — learning ML step by step in Python
 - `lesson-10-random-forest.ipynb` — random forest (Lesson 10): ensemble of decision trees with bagging + majority vote; Iris dataset, 5-fold CV — Decision Tree 0.953 vs Random Forest (100 trees) 0.967; n_estimators 10/100/500 all 0.967; most important feature petal length.
 - `lesson-11-k-nearest-neighbors.ipynb` — k-nearest neighbors (Lesson 11): lazy learning, Euclidean distance; Iris dataset, StandardScaler, k=5 accuracy 1.0; k=1/5/15 all 1.0; sample [5.1, 3.5, 1.4, 0.2] predicted setosa.
 - `lesson-12-support-vector-machine.ipynb` — support vector machine (Lesson 12): max-margin hyperplane, support vectors, kernel trick; Iris dataset, StandardScaler — linear kernel 0.967, rbf kernel 1.0; rbf support vectors 8/20/18 per class.
+- `lesson-13-k-means-clustering.ipynb` — k-means clustering (Lesson 13): unsupervised clustering with centroids + inertia; Iris dataset, StandardScaler — elbow at K=3 (inertia 600.0 → 222.4 → 139.8 → 114.1 → 90.9); cluster sizes 50/47/53, close to the true species.
 
 ## Run it
 

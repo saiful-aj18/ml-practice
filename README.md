@@ -16,6 +16,11 @@ Small machine learning practice notebooks — learning ML step by step in Python
 - `lesson-11-k-nearest-neighbors.ipynb` — k-nearest neighbors (Lesson 11): lazy learning, Euclidean distance; Iris dataset, StandardScaler, k=5 accuracy 1.0; k=1/5/15 all 1.0; sample [5.1, 3.5, 1.4, 0.2] predicted setosa.
 - `lesson-12-support-vector-machine.ipynb` — support vector machine (Lesson 12): max-margin hyperplane, support vectors, kernel trick; Iris dataset, StandardScaler — linear kernel 0.967, rbf kernel 1.0; rbf support vectors 8/20/18 per class.
 - `lesson-13-k-means-clustering.ipynb` — k-means clustering (Lesson 13): unsupervised clustering with centroids + inertia; Iris dataset, StandardScaler — elbow at K=3 (inertia 600.0 → 222.4 → 139.8 → 114.1 → 90.9); cluster sizes 50/47/53, close to the true species.
+- `lesson-14-pca.ipynb` — PCA (Lesson 14): dimensionality reduction; Iris dataset, StandardScaler — 4 → 2 components, explained variance 0.7296 + 0.2285 = 0.958; 3 components keep 0.995; scatter plot of the first 2 components.
+- `lesson-15-neural-network.ipynb` — neural network (Lesson 15): perceptron + activation functions (step, sigmoid, ReLU); Iris setosa vs versicolor, sklearn Perceptron accuracy 0.95; hand-rolled perceptron learns the AND gate (weights [2, 1], bias -2); OR gate practice.
+- `lesson-16-backpropagation-mlp.ipynb` — backpropagation + MLP (Lesson 16): MLPClassifier; XOR with hidden layer (4,) — accuracy 1.0, loss 0.0818; Iris with hidden (10,) — accuracy 0.967; hidden (2,) cannot learn XOR (0.5).
+- `lesson-17-cnn-basics.ipynb` — CNN basics (Lesson 17): convolution with a 3×3 edge-detection kernel on a 5×5 image → [[5, 3, 5], [3, 0, 3], [5, 3, 5]]; Keras model — Conv2D + MaxPooling2D + Flatten + Dense, 54,410 trainable params.
+- `lesson-18-nlp-bag-of-words.ipynb` — NLP (Lesson 18): text preprocessing + Bag of Words; CountVectorizer vocabulary ['deep', 'fun', 'is', 'learning', 'love', 'machine']; sentiment classifier — 'I loved the amazing film' → positive (1), 'This movie is terrible' → negative (0).
 
 ## Run it
 

@@ -21,6 +21,7 @@ Small machine learning practice notebooks — learning ML step by step in Python
 - `lesson-16-backpropagation-mlp.ipynb` — backpropagation + MLP (Lesson 16): MLPClassifier; XOR with hidden layer (4,) — accuracy 1.0, loss 0.0818; Iris with hidden (10,) — accuracy 0.967; hidden (2,) cannot learn XOR (0.5).
 - `lesson-17-cnn-basics.ipynb` — CNN basics (Lesson 17): convolution with a 3×3 edge-detection kernel on a 5×5 image → [[5, 3, 5], [3, 0, 3], [5, 3, 5]]; Keras model — Conv2D + MaxPooling2D + Flatten + Dense, 54,410 trainable params.
 - `lesson-18-nlp-bag-of-words.ipynb` — NLP (Lesson 18): text preprocessing + Bag of Words; CountVectorizer vocabulary ['deep', 'fun', 'is', 'learning', 'love', 'machine']; sentiment classifier — 'I loved the amazing film' → positive (1), 'This movie is terrible' → negative (0).
+- `lesson-19-model-saving-deployment.ipynb` — model saving + deployment (Lesson 19): joblib save/load; Iris LogisticRegression accuracy 1.0, loaded model predicts [0] (setosa) for [5.1, 3.5, 1.4, 0.2] — same as before saving; Flask /predict endpoint tested with test_client() → {'prediction': 0}; practice — saved/loaded Random Forest, test accuracy 1.0.
 
 ## Run it
 

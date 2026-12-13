@@ -27,6 +27,7 @@ Small machine learning practice notebooks — learning ML step by step in Python
 - `lesson-22-content-based-recommendation.ipynb` — content-based filtering (Lesson 22): TF-IDF + cosine similarity on the 6-item Orderly menu; Chicken Burger → Beef Burger 0.57, Chicken Sandwich 0.40; Coke 0.0 with all items. Note: the delivered lesson quoted 0.44/0.42 — those numbers do not reproduce with scikit-learn 1.9.1; the notebook keeps the lesson's exact code and reports the actual outputs.
 - `lesson-23-collaborative-filtering.ipynb` — collaborative filtering (Lesson 23): user-item matrix + user-user cosine similarity; Rahim's nearest neighbour Karim 0.87, predicted Fries 3.47 vs Coke 1.47 — recommend Fries; Orderly 4-customer × 5-item run — Karim 0.75, Fries 2.47 vs Coke 1.32; cold-start problem noted.
 - `lesson-24-customer-segmentation.ipynb` — customer segmentation (Lesson 24): K-Means (k=3) + StandardScaler on Orderly customers (monthly_orders, avg_bill_taka, days_since_last_order); segments — regular 12.4 orders/483 taka/2 days, churned 2.8/220/21 days, big-bill 6.0/900/5.2 days.
+- `lesson-25-demand-forecasting.ipynb` — demand forecasting (Lesson 25): time series → supervised problem with lag features (lag1/lag7/dow), chronological train-test split to avoid leakage; LinearRegression on 60 days of Orderly sales — MAE 392.2 vs mean-baseline 904.3, R² train 0.895; tomorrow's forecast 9240.6.
 
 ## Run it
 
